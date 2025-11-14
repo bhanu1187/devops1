@@ -1,0 +1,2 @@
+docker build -t webapp:v1 .
+docker run -d -p 8081:80 webapp:v1
